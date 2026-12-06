@@ -1,0 +1,23 @@
+{
+  "Author": "Maple Clover",
+  "Name": "EmberLaSync",
+  "InternalName": "EmberLaSync",
+  "AssemblyVersion": "0.0.0.2",
+  "Description": "Browse a Lalachievements-inspired profile and collection tabs using local game data. Automatically load public Lodestone portraits and optionally fetch achievement dates, with automatic character matching. Unsupported progress is labelled unknown. No website uploads, credentials, or account connection.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/MapleEmbers/EmberWorks-Repo",
+  "Tags": [
+    "achievements",
+    "collections",
+    "lalachievements",
+    "tracking"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "In-game collections with automatic Lodestone portraits and optional dates.",
+  "Changelog": "Added ablilty to click crafting sources to open the relivant log",
+  "AcceptsFeedback": true
+}
