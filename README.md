@@ -3,6 +3,7 @@
 ### Currant plugins
 - Ember Delivery
 - Ember Tweaks
+- Ember Lalacheivements Sync (VERY MUCH A WIP, DOES NOT SYNC WITH LA YET!)
 
 ## Activating in-game
 
