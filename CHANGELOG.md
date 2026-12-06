@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ember Tweaks
+### v0.1.0.3
+- [TWEAK] Added a tweak to show the collectables grade by coloring the inventory's collectable icon.
 ### v0.1.0.2
 - [BUG FIX] Show a completion tick for gathering and crafting level brackets with no items or recipes. Bug found by Lotus Bloom.
 ### v0.1.0.1
