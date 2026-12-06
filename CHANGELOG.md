@@ -13,6 +13,8 @@
 - Initial release.
 
 ## Ember Lalachievement Sync
+### v0.0.0.3
+- Added Mastery crafting books page.
 ### v0.0.0.2
 - Added ablilty to click crafting sources to open the relivant log.
 ### v0.0.0.1
