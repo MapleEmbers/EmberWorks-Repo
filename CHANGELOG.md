@@ -13,6 +13,9 @@
 - Initial release.
 
 ## Ember Lalachievement Sync
+### v0.0.0.2
+- Added ablilty to click crafting sources to open the relivant log.
 ### v0.0.0.1
 - Initial release.
+
 NOTE: This is not fully functional and still needs work, the ground work is in place but a LOT needs tweaked and more data sources need added to help with collecting things in game.
