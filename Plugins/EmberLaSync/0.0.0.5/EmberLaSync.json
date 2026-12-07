@@ -1,0 +1,23 @@
+{
+  "Author": "Maple Clover",
+  "Name": "EmberLaSync",
+  "InternalName": "EmberLaSync",
+  "AssemblyVersion": "0.0.0.5",
+  "Description": "Browse a Lalachievements-inspired profile and collection tabs using local game data. Automatically load public Lodestone portraits and optionally fetch achievement dates, with automatic character matching. Unsupported progress is labelled unknown. No website uploads, credentials, or account connection.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/MapleEmbers/EmberWorks-Repo",
+  "Tags": [
+    "achievements",
+    "collections",
+    "lalachievements",
+    "tracking"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "In-game collections with automatic Lodestone portraits and optional dates.",
+  "Changelog": "### v0.0.0.5\r\n- Merged same shop ID's into one entry to reduce clutter.\r\n- Added Kupo-o-Fortune as a shared for all \r\n- Added collector's edition, historical preorder, and selected merchandise bonus sources with official links.\r\n- Fixed orchestrion list icons using each roll's linked item icon.\r\n- Added verified art book and soundtrack item-code sources, including Wind-up Erenville.\r\n- Added zone-specific Cosmic Fortune sources and linked coffer rewards with icon 63887.\r\n- Added Firmament Fete Present routes and source icon 63927; Faux Commander exchanges use icon 63920.\r\n- Replaced portrait preview category icons with native component artwork and layered kit previews, including adventurer plate parts and selectable alternatives. Kits without native design links are explicitly unavailable.\r\n- Mapped 204 missing framer's kit acquisition sources: Crystalline Conflict seasons 1-21 rank/tier rewards, Ten Year Anniversary, Yo-kai Watch, and Lauded, retaining historical restrictions, costs, and claim requirements.\r\n- Simplified kit previews: removed single-option component text and the artwork disclaimer; alternative dropdowns now sit inline with their labels below the images.",
+  "AcceptsFeedback": true
+}
