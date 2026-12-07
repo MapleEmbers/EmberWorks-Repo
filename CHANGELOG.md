@@ -13,6 +13,21 @@
 - Initial release.
 
 ## Ember Lalachievement Sync
+### v0.0.0.5
+- Merged same shop ID's into one entry to reduce clutter.
+- Added Kupo-o-Fortune as a shared for all 
+- Added collector's edition, historical preorder, and selected merchandise bonus sources with official links.
+- Fixed orchestrion list icons using each roll's linked item icon.
+- Added verified art book and soundtrack item-code sources, including Wind-up Erenville.
+- Added zone-specific Cosmic Fortune sources and linked coffer rewards with icon 63887.
+- Added Firmament Fete Present routes and source icon 63927; Faux Commander exchanges use icon 63920.
+- Replaced portrait preview category icons with native component artwork and layered kit previews, including adventurer plate parts and selectable alternatives. Kits without native design links are explicitly unavailable.
+- Mapped 204 missing framer's kit acquisition sources: Crystalline Conflict seasons 1-21 rank/tier rewards, Ten Year Anniversary, Yo-kai Watch, and Lauded, retaining historical restrictions, costs, and claim requirements.
+- Simplified kit previews: removed single-option component text and the artwork disclaimer; alternative dropdowns now sit inline with their labels below the images.
+
+### v0.0.0.4
+- Added Riding maps tracking.
+
 ### v0.0.0.3
 - Added Mastery crafting books page.
 ### v0.0.0.2
