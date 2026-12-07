@@ -93,7 +93,7 @@
     "Author": "Maple Clover",
     "Name": "EmberLaSync",
     "InternalName": "EmberLaSync",
-    "AssemblyVersion": "0.0.0.3",
+    "AssemblyVersion": "0.0.0.4",
     "Description": "Browse a Lalachievements-inspired profile and collection tabs using local game data. Automatically load public Lodestone portraits and optionally fetch achievement dates, with automatic character matching. Unsupported progress is labelled unknown. No website uploads, credentials, or account connection.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/MapleEmbers/EmberWorks-Repo",
@@ -110,12 +110,12 @@
     "LoadPriority": 0,
     "Punchline": "In-game collections with automatic Lodestone portraits and optional dates.",
     "AcceptsFeedback": true,
-    "LastUpdate": "1796599294",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/MapleEmbers/EmberWorks-Repo/main/Plugins/EmberLaSync/0.0.0.3/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/MapleEmbers/EmberWorks-Repo/main/Plugins/EmberLaSync/0.0.0.3/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/MapleEmbers/EmberWorks-Repo/main/Plugins/EmberLaSync/0.0.0.3/latest.zip",
+    "LastUpdate": "1796605524",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/MapleEmbers/EmberWorks-Repo/main/Plugins/EmberLaSync/0.0.0.4/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/MapleEmbers/EmberWorks-Repo/main/Plugins/EmberLaSync/0.0.0.4/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/MapleEmbers/EmberWorks-Repo/main/Plugins/EmberLaSync/0.0.0.4/latest.zip",
     "IsTestingExclusive": true,
-    "TestingAssemblyVersion": "0.0.0.3",
-    "Changelog": "Added Mastery crafting books page"
+    "TestingAssemblyVersion": "0.0.0.4",
+    "Changelog": "Added riding maps tracking"
   }
 ]
