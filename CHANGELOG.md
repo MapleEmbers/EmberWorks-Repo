@@ -13,6 +13,11 @@
 - Initial release.
 
 ## Ember Lalachievement Sync
+### v0.0.0.6
+- Added The Hunt tracker with automatic participation tracking, achievement/region progress, manual kill logging, and card layout.
+- Added saved per-collection Profile Spiderweb toggles split into Lalachievements and Bonus with independent master switches.
+- Ordered Hunt, Folklore, and Riding Maps expansion filters by native expansion release order with All first
+
 ### v0.0.0.5
 - Merged same shop ID's into one entry to reduce clutter.
 - Added Kupo-o-Fortune as a shared for all 
