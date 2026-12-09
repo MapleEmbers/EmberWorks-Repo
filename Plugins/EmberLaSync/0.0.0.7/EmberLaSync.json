@@ -1,0 +1,23 @@
+{
+  "Author": "Maple Clover",
+  "Name": "EmberLaSync",
+  "InternalName": "EmberLaSync",
+  "AssemblyVersion": "0.0.0.7",
+  "Description": "Browse a Lalachievements-inspired profile and collection tabs using local game data. Automatically load public Lodestone portraits and optionally fetch achievement dates, with automatic character matching. Unsupported progress is labelled unknown. No website uploads, credentials, or account connection.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/MapleEmbers/EmberWorks-Repo",
+  "Tags": [
+    "achievements",
+    "collections",
+    "lalachievements",
+    "tracking"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "In-game collections with automatic Lodestone portraits and optional dates.",
+  "Changelog": "## v0.0.0.7\r\n- Grouped matching duty difficulties into equal-width entries on one row, each with its own status, details, and green background when cleared; matching high-end versions are included.\r\n- Grouped reviewed Minstrel's Ballad Extreme trials with their differently named normal duties, including matching Unreal versions.\r\n- Simplified duty entries to show their highest confirmed unlock, clear, or exploration milestone; hover for the individual statuses.\r\n- Simplified duty quest details and prefer completed quest routes when multiple routes are linked.",
+  "AcceptsFeedback": true
+}

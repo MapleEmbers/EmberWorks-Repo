@@ -93,7 +93,7 @@
     "Author": "Maple Clover",
     "Name": "EmberLaSync",
     "InternalName": "EmberLaSync",
-    "AssemblyVersion": "0.0.0.6",
+    "AssemblyVersion": "0.0.0.7",
     "Description": "Browse a Lalachievements-inspired profile and collection tabs using local game data. Automatically load public Lodestone portraits and optionally fetch achievement dates, with automatic character matching. Unsupported progress is labelled unknown. No website uploads, credentials, or account connection.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/MapleEmbers/EmberWorks-Repo",
@@ -110,12 +110,12 @@
     "LoadPriority": 0,
     "Punchline": "In-game collections with automatic Lodestone portraits and optional dates.",
     "AcceptsFeedback": true,
-    "LastUpdate": "1796751102",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/MapleEmbers/EmberWorks-Repo/main/Plugins/EmberLaSync/0.0.0.6/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/MapleEmbers/EmberWorks-Repo/main/Plugins/EmberLaSync/0.0.0.6/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/MapleEmbers/EmberWorks-Repo/main/Plugins/EmberLaSync/0.0.0.6/latest.zip",
+    "LastUpdate": "1796829209",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/MapleEmbers/EmberWorks-Repo/main/Plugins/EmberLaSync/0.0.0.7/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/MapleEmbers/EmberWorks-Repo/main/Plugins/EmberLaSync/0.0.0.7/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/MapleEmbers/EmberWorks-Repo/main/Plugins/EmberLaSync/0.0.0.7/latest.zip",
     "IsTestingExclusive": true,
-    "TestingAssemblyVersion": "0.0.0.6",
-    "Changelog": "## v0.0.0.6\r\n- Added The Hunt tracker with automatic participation tracking, achievement/region progress, manual kill logging, and card layout.\r\n- Added saved per-collection Profile Spiderweb toggles split into Lalachievements and Bonus with independent master switches.\r\n- Ordered Hunt, Folklore, and Riding Maps expansion filters by native expansion release order with All first"
+    "TestingAssemblyVersion": "0.0.0.7",
+    "Changelog": "## v0.0.0.7\r\n- Grouped matching duty difficulties into equal-width entries on one row, each with its own status, details, and green background when cleared; matching high-end versions are included.\r\n- Grouped reviewed Minstrel's Ballad Extreme trials with their differently named normal duties, including matching Unreal versions.\r\n- Simplified duty entries to show their highest confirmed unlock, clear, or exploration milestone; hover for the individual statuses.\r\n- Simplified duty quest details and prefer completed quest routes when multiple routes are linked."
   }
 ]
