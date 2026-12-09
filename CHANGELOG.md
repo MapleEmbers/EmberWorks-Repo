@@ -15,6 +15,12 @@
 - Initial release.
 
 ## Ember Lalachievement Sync
+### v0.0.0.7
+- Grouped matching duty difficulties into equal-width entries on one row, each with its own status, details, and green background when cleared; matching high-end versions are included.
+- Grouped reviewed Minstrel's Ballad Extreme trials with their differently named normal duties, including matching Unreal versions.
+- Simplified duty entries to show their highest confirmed unlock, clear, or exploration milestone; hover for the individual statuses.
+- Simplified duty quest details and prefer completed quest routes when multiple routes are linked.
+
 ### v0.0.0.6
 - Added The Hunt tracker with automatic participation tracking, achievement/region progress, manual kill logging, and card layout.
 - Added saved per-collection Profile Spiderweb toggles split into Lalachievements and Bonus with independent master switches.
