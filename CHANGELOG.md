@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ember Tweaks
+### v0.1.0.4
+- [TWEAK] Ownership at a glance added
 ### v0.1.0.3
 - [TWEAK] Added a tweak to show the collectables grade by coloring the inventory's collectable icon.
 ### v0.1.0.2
