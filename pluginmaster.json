@@ -5,7 +5,7 @@
     "Punchline": "Quality-of-life tweaks for Final Fantasy XIV.",
     "Description": "Ember Tweaks is a Dalamud plugin for customizable quality-of-life improvements in Final Fantasy XIV.",
     "InternalName": "EmberTweaks",
-    "AssemblyVersion": "0.1.0.3",
+    "AssemblyVersion": "0.1.0.4",
     "RepoUrl": "https://github.com/MapleEmbers/EmberWorks-Repo",
     "ApplicableVersion": "any",
     "Tags": [
@@ -23,13 +23,13 @@
     "IsHide": false,
     "IsTestingExclusive": true,
     "DownloadCount": 0,
-    "LastUpdate": "1796511668",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/MapleEmbers/EmberWorks-Repo/main/Plugins/EmberTweaks/0.1.0.3/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/MapleEmbers/EmberWorks-Repo/main/Plugins/EmberTweaks/0.1.0.3/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/MapleEmbers/EmberWorks-Repo/main/Plugins/EmberTweaks/0.1.0.3/latest.zip",
-    "Changelog": "Added ColorCollectables Tweak",
+    "LastUpdate": "1796920601",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/MapleEmbers/EmberWorks-Repo/main/Plugins/EmberTweaks/0.1.0.4/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/MapleEmbers/EmberWorks-Repo/main/Plugins/EmberTweaks/0.1.0.4/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/MapleEmbers/EmberWorks-Repo/main/Plugins/EmberTweaks/0.1.0.4/latest.zip",
+    "Changelog": "[TWEAK] Ownership at a glance added",
     "AcceptsFeedback": true,
-    "TestingAssemblyVersion": "0.1.0.3"
+    "TestingAssemblyVersion": "0.1.0.4"
   },
   {
     "DownloadCount": 0,
