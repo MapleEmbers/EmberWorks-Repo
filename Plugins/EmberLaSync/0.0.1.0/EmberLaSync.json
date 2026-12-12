@@ -1,0 +1,23 @@
+{
+  "Author": "Maple Clover",
+  "Name": "EmberLaSync",
+  "InternalName": "EmberLaSync",
+  "AssemblyVersion": "0.0.1.0",
+  "Description": "Browse a Lalachievements-inspired profile and collection tabs using local game data. Automatically load public Lodestone portraits and optionally fetch achievement dates, with automatic character matching. Unsupported progress is labelled unknown. No website uploads, credentials, or account connection.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/MapleEmbers/EmberWorks-Repo",
+  "Tags": [
+    "achievements",
+    "collections",
+    "lalachievements",
+    "tracking"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "In-game collections with automatic Lodestone portraits and optional dates.",
+  "Changelog": "## v0.0.1.0\r\n- Added Themes, a full redesign that reskins the whole plugin with card-based layouts. Choose between Navy, Maroon and Violet from the new Theme dropdown in Settings; any theme requests can be made on discord to me directly.\r\n- Added duty collectable tracking to the duty list: each duty shows icons for its collectable drops (full colour with a green border when owned, greyscale with a red border when missing) and a progress bar along the bottom of the card.\r\n- Added a preview player for orchestrion rolls in the details panel with play/stop and track progress. Playback is client-side only and temporarily mutes the game's BGM while previewing.\r\n- Added achievement tooltips to the details panel showing the achievement's icon, name, objective and your progress.\r\n- Added Yo-kai Watch: Gather One, Gather All! event sources for minions and their Yo-kai weapons, including Yo-kai Medal and Legendary Medal exchanges.\r\n- Fixed Crystalline Conflict season framer's kits being listed as Events instead of PvP.\r\n- Redesigned the details panel with a header locked to the top and footer locked to the bottom.\r\n- Page filters and pagination now stay in place while only the content below them scrolls.",
+  "AcceptsFeedback": true
+}
