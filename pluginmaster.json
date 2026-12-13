@@ -117,5 +117,35 @@
     "IsTestingExclusive": true,
     "TestingAssemblyVersion": "0.0.1.0",
     "Changelog": "## v0.0.1.0\r\n- Added Themes, a full redesign that reskins the whole plugin with card-based layouts. Choose between Navy, Maroon and Violet from the new Theme dropdown in Settings; any theme requests can be made on discord to me directly.\r\n- Added duty collectable tracking to the duty list: each duty shows icons for its collectable drops (full colour with a green border when owned, greyscale with a red border when missing) and a progress bar along the bottom of the card.\r\n- Added a preview player for orchestrion rolls in the details panel with play/stop and track progress. Playback is client-side only and temporarily mutes the game's BGM while previewing.\r\n- Added achievement tooltips to the details panel showing the achievement's icon, name, objective and your progress.\r\n- Added Yo-kai Watch: Gather One, Gather All! event sources for minions and their Yo-kai weapons, including Yo-kai Medal and Legendary Medal exchanges.\r\n- Fixed Crystalline Conflict season framer's kits being listed as Events instead of PvP.\r\n- Redesigned the details panel with a header locked to the top and footer locked to the bottom.\r\n- Page filters and pagination now stay in place while only the content below them scrolls."
+  },
+  {
+    "DownloadCount": 0,
+    "Author": "Maple Clover",
+    "Name": "Ember Rolls",
+    "InternalName": "EmberRolls",
+    "AssemblyVersion": "0.0.0.1",
+    "Description": "Build a playlist from the orchestrion rolls your character has unlocked and listen to it like a music player, with shuffle, repeat and a compact mini mode. Playback is client-side only; the game's BGM is muted while a roll plays and your original BGM setting is restored when it stops.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/MapleEmbers/EmberWorks-Repo",
+    "Tags": [
+      "orchestrion",
+      "music",
+      "player",
+      "playlist"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "A playlist music player for the orchestrion rolls you have unlocked.",
+    "AcceptsFeedback": true,
+    "IsTestingExclusive": true,
+    "LastUpdate": "1797198463",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/MapleEmbers/EmberWorks-Repo/main/Plugins/EmberRolls/0.0.0.1/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/MapleEmbers/EmberWorks-Repo/main/Plugins/EmberRolls/0.0.0.1/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/MapleEmbers/EmberWorks-Repo/main/Plugins/EmberRolls/0.0.0.1/latest.zip",
+    "TestingAssemblyVersion": "0.0.0.1",
+    "Changelog": "- Initial release"
   }
 ]

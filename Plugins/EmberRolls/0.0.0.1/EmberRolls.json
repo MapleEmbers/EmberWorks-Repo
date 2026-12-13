@@ -1,0 +1,23 @@
+{
+  "Author": "Maple Clover",
+  "Name": "Ember Rolls",
+  "InternalName": "EmberRolls",
+  "AssemblyVersion": "0.0.0.1",
+  "Description": "Build a playlist from the orchestrion rolls your character has unlocked and listen to it like a music player, with shuffle, repeat and a compact mini mode. Playback is client-side only; the game's BGM is muted while a roll plays and your original BGM setting is restored when it stops.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/MapleEmbers/EmberWorks-Repo",
+  "Tags": [
+    "orchestrion",
+    "music",
+    "player",
+    "playlist"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "A playlist music player for the orchestrion rolls you have unlocked.",
+  "Changelog": "- Initial release",
+  "AcceptsFeedback": true
+}

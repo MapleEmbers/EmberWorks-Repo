@@ -16,6 +16,10 @@
 ### v0.0.0.1
 - Initial release.
 
+## Ember Rolls
+### v0.0.0.1
+- Initial release
+
 ## Ember Lalachievement Sync
 ### v0.0.0.7
 - Grouped matching duty difficulties into equal-width entries on one row, each with its own status, details, and green background when cleared; matching high-end versions are included.
