@@ -16,6 +16,6 @@
   "CanUnloadAsync": false,
   "LoadPriority": 0,
   "Punchline": "Quality-of-life tweaks for Final Fantasy XIV.",
-  "Changelog": "[TWEAK] Ownership at a glance added",
+  "Changelog": "[TWEAK] Added inventory and shop ownership indicators and a new Settings window with themes.",
   "AcceptsFeedback": true
 }

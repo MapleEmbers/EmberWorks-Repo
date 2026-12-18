@@ -23,11 +23,11 @@
     "IsHide": false,
     "IsTestingExclusive": true,
     "DownloadCount": 0,
-    "LastUpdate": "1796920601",
+    "LastUpdate": "1797557592",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/MapleEmbers/EmberWorks-Repo/main/Plugins/EmberTweaks/0.1.0.4/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/MapleEmbers/EmberWorks-Repo/main/Plugins/EmberTweaks/0.1.0.4/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/MapleEmbers/EmberWorks-Repo/main/Plugins/EmberTweaks/0.1.0.4/latest.zip",
-    "Changelog": "[TWEAK] Ownership at a glance added",
+    "Changelog": "[TWEAK] Added inventory and shop ownership indicators and a new Settings window with themes.",
     "AcceptsFeedback": true,
     "TestingAssemblyVersion": "0.1.0.4"
   },
