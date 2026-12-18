@@ -1,0 +1,25 @@
+{
+  "Author": "Maple Clover",
+  "Name": "Ember Meld",
+  "InternalName": "EmberMeld",
+  "AssemblyVersion": "0.0.0.1",
+  "Description": "A themed melding companion showing equipped gear stats and materia caps, with a crafting and gathering materia goal planner and shopping list. Planning is read-only: perform melding through the game's native interface.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/MapleEmbers/EmberWorks-Repo",
+  "Tags": [
+    "materia",
+    "melding",
+    "gear",
+    "stats",
+    "crafting",
+    "gathering"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "See your gear's materia capacity and plan crafting and gathering melds.",
+  "Changelog": "- Initial release",
+  "AcceptsFeedback": true
+}
