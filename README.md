@@ -5,6 +5,7 @@
 - Ember Tweaks
 - Ember Lalacheivements Sync (VERY MUCH A WIP, DOES NOT SYNC WITH LA YET!)
 - Ember Rolls
+- Ember Meld
 
 ## Activating in-game
 
